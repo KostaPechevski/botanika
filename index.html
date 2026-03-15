@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Botanika – урбана кафана во срцето на Скопје. Современа македонска кујна, урбано мезе, модерни главни јадења и коктели на Орце Николов.">
+    <title>Botanika – Urbana Kafana Skopje | Urban Food & Meze</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <a href="#" class="logo-link" aria-label="Scroll to top">
+            <img src="logo.jpg" alt="Botanika logo" class="header-logo">
+        </a>
+    </header>
+
+    <!-- Instagram & Language Toggle (same structure/behavior as 15za12) -->
+    <div class="lang-toggle-container">
+        <a href="https://www.instagram.com/botanika.urbana.kafana/" class="instagram-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+            <span aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+            </span>
+            <span>@botanika.urbana.kafana</span>
+        </a>
+        <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">
+            <span class="lang-option active" data-lang="mk">MK</span>
+            <span class="lang-separator">|</span>
+            <span class="lang-option" data-lang="en">EN</span>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1400&h=900&fit=crop" alt="Greenery and urban interior" loading="eager">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-headline" data-i18n="hero.headline">Врвна храна. Урбана атмосфера.</h1>
+            <p class="hero-subtext" data-i18n="hero.subtext">Кафана со карактер – преку ден, навечер, и за ваши настани.</p>
+            <div class="hero-cta">
+                <a href="tel:+38900000000" class="btn btn-primary">
+                    <span class="btn-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </span>
+                    <span data-i18n="cta.call">Повикај сега</span>
+                </a>
+                <a href="https://korpa.mk/partner/botanika-urbana-kafana" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <span class="btn-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </span>
+                    <span data-i18n="cta.korpa">Korpa</span>
+                </a>
+                <a href="https://wolt.com/mk/mkd/skopje/restaurant/botani-urbana-kafana?srsltid=AfmBOopxae9DXOwQKNZzK1RCX-w6N5xu3UtIKKRpFf4g72TCA9hwee_d" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <span class="btn-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </span>
+                    <span data-i18n="cta.wolt">Wolt</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 data-i18n="menu.title">Мени</h2>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.salads.title">Салати</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="true">−</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.green-mix-blue-cheese-fig.name">Зелен микс со сино сирење и смоква</span>
+                                <span class="item-price">420 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.green-mix-blue-cheese-fig.desc">Бејби микс, слатко од смоква, сино сирење, фстак, дресинг</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.green-mix-mango-mozzarella-prosciutto.name">Зелен микс со манго, бејби моцарела и пршута</span>
+                                <span class="item-price">490 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.green-mix-mango-mozzarella-prosciutto.desc">Зелен микс, манго, бејби моцарела, крцкава свинска пршута, карамелизирани лешници, дресинг</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.iceberg.name">Ајсберг салата</span>
+                                <span class="item-price">260 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.iceberg.desc">Ајсберг салата, ротквица, пченка</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.crispy.name">Криспи салата</span>
+                                <span class="item-price">320 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.crispy.desc">Зелен микс, семки од тиква, семки од сончоглед, дресинг</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.mediterranean.name">Медитеранска салата</span>
+                                <span class="item-price">390 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.mediterranean.desc">Зелен микс, шери, краставица, фета сирење, маслинки, дресинг</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.green-mix-caramel-walnuts-goat-cheese.name">Зелен микс со карамел ореви и козјо</span>
+                                <span class="item-price">380 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.green-mix-caramel-walnuts-goat-cheese.desc">Зелен микс, пиклд кромид, крушка, потпечени карамелизирани ореви, брусница, козјо сирење</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.avocado.name">Авокадо салата</span>
+                                <span class="item-price">420 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.avocado.desc">Зелен микс, моцарела, авокадо, боровница, малина, дресинг</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.taratur.name">Таратур</span>
+                                <span class="item-price">220 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.taratur.desc">Краставица, павлака, ореви, маслиново</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.shopska.name">Шопска салата</span>
+                                <span class="item-price">260 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.shopska.desc">Домат, краставица, сирење, кромид</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.greek-sheep-cheese.name">Грчка салата со овчо сирење</span>
+                                <span class="item-price">350 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.greek-sheep-cheese.desc">Домат, краставица, маслинки, сирење, кромид, оригано</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.macedonian.name">Македонска салата</span>
+                                <span class="item-price">260 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.macedonian.desc">домат, пиперки, кромид</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.vitamin-apple.name">Витаминска салата со јаболко</span>
+                                <span class="item-price">230 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.vitamin-apple.desc">Морков, зелка, цвекло, јаболко, дресинг</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.salads.tomato.name">Домат салата</span>
+                                <span class="item-price">230 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.salads.tomato.desc">Домат на кругови, црвен кромид, маслинки</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.urban-meze.title">Урбано мезе</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.brie-pastry-blueberry-jam.name">Бри сирење потпечено во лиснато тесто со џем од боровинки (2-3 особи)</span>
+                                <span class="item-price">460 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.brie-pastry-blueberry-jam.desc">Бри сирење, лиснато тесто, јајце, џем од боровници</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.baked-feta-honey-fig.name">Фета во фурна со медени смокви</span>
+                                <span class="item-price">300 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.baked-feta-honey-fig.desc">Фета сирење, мед, слатко од смокви, фстак</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.mango-crispy-shrimp-avocado.name">Манго криспи шкампи врз авокадо намаз</span>
+                                <span class="item-price">800 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.mango-crispy-shrimp-avocado.desc">Криспи шкампи, авокадо намаз со лајм, манго, чили пиперче, црвена пиперка, магдонос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.hem-cheese-remix.name">Хем & Чиз ремикс</span>
+                                <span class="item-price">320 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.hem-cheese-remix.desc">Бомбици од брокула, ајдамер, пармезан, свинска деликатесна шунка, чедар сос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.baked-feta-garlic-cherry.name">Фета од фурна со лукче и шери</span>
+                                <span class="item-price">330 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.baked-feta-garlic-cherry.desc">Фета сирење, маслиново, лукче, шери, потпечено лепче</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.mozzarella-tart-cherry-pesto.name">Моцарела тарт, шери и песто сос</span>
+                                <span class="item-price">220 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.mozzarella-tart-cherry-pesto.desc">Потпечено лиснато тесто, моцарела, шери домати, домашен песто сос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.zucchini-sticks.name">Зукини стикс</span>
+                                <span class="item-price">260 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.zucchini-sticks.desc">Тиквици, пармезан, панко, ранч сос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.caprese-baby-bites.name">Капрезе бејби бајтс</span>
+                                <span class="item-price">280 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.caprese-baby-bites.desc">Шери, бејби моцарела, маслинки, босилек, песто сос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.crispy-cheese-bites.name">Криспи чиз бајтс</span>
+                                <span class="item-price">280 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.crispy-cheese-bites.desc">Пармезан, моцарела</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.mushroom-tart.name">Тарт со печурки</span>
+                                <span class="item-price">180 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.mushroom-tart.desc">Лиснато тесто, свежи шампињони, кромид, лук, моцарела, зачини</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.goat-cheese-crust-honey-sesame.name">Козјо сирење со зачини во кора со мед и сусам</span>
+                                <span class="item-price">280 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.goat-cheese-crust-honey-sesame.desc">Козјо сирење, кора, сусам, мед, мајчина душица</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.eggplant-blended-feta.name">Модар домат врз блендирана фета</span>
+                                <span class="item-price">330 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.eggplant-blended-feta.desc">Модар домат, фета, крем сир, лук, мед, лимон, зачини</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.leek-blended-feta-pistachio.name">Праз врз блендирана фета со дробени фстаци</span>
+                                <span class="item-price">300 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.leek-blended-feta-pistachio.desc">Праз, фета, крем сир, маџун калинка, фстаци</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.beef-tartare.name">Тартар бифтек</span>
+                                <span class="item-price">850 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.beef-tartare.desc">Специјалитет на шефот</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.crispy-mozzarella-tomato-paste.name">Криспи моцарела врз доматна паста</span>
+                                <span class="item-price">260 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.crispy-mozzarella-tomato-paste.desc">Моцарела, јајце, домашен доматен сос, корнфлекс</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.porcini-butter.name">Вргањ на путер</span>
+                                <span class="item-price">600 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.porcini-butter.desc">Вргањ, путер, лук, магдонос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.crispy-shrimp-sauce.name">Криспи шкампи со сос</span>
+                                <span class="item-price">600 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.crispy-shrimp-sauce.desc">Шкампи, криспи обвивка, сос, зелен микс</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.urban-meze.cracklings-piece.name">Крцкалчиња на парче</span>
+                                <span class="item-price">60 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.urban-meze.cracklings-piece.desc">Кори, урда, лукче, магдонос</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.burger.title">Бургер</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.burger.double-smashed.name">Double smashed burger (две плескавици)</span>
+                                <span class="item-price">550 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.burger.double-smashed.desc">Бриош лепче, чедар, 100% телешко месо, кисели краставички, домашен бургер сос, дресинг, зачинет крцкав помфрит</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.burger.fries-spiced.name">Помфрит со зачини</span>
+                                <span class="item-price">150 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.burger.fries-spiced.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.burger.sauce-burger.name">Бургер сос</span>
+                                <span class="item-price">30 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.burger.sauce-burger.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.burger.sauce-chili.name">Чили сос</span>
+                                <span class="item-price">30 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.burger.sauce-chili.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.burger.sauce-ranch.name">Ранч сос</span>
+                                <span class="item-price">30 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.burger.sauce-ranch.desc"></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.traditional-meze.title">Традиционално мезе</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.traditional-meze.grilled-beaten-cheese-bacon.name">Биено сирење со сланина на скара</span>
+                                <span class="item-price">260 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.traditional-meze.grilled-beaten-cheese-bacon.desc">Биено сирење обвиено во сланина</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.traditional-meze.melted-cheese-bread.name">Хомогено топено сирење со лепче (2 особи)</span>
+                                <span class="item-price">330 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.traditional-meze.melted-cheese-bread.desc">Ајдамер, моцарела жолта, пармезан, сино сирење, хопла, лепче</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.traditional-meze.mushrooms-butter.name">Шампињони на путер</span>
+                                <span class="item-price">230 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.traditional-meze.mushrooms-butter.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.traditional-meze.ajvar.name">Ајвар</span>
+                                <span class="item-price">200 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.traditional-meze.ajvar.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.traditional-meze.grilled-zucchini.name">Тиквици на скара</span>
+                                <span class="item-price">260 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.traditional-meze.grilled-zucchini.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.traditional-meze.sheep-cheese.name">Овчо сирење</span>
+                                <span class="item-price">240 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.traditional-meze.sheep-cheese.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.traditional-meze.pork-prosciutto.name">Свинска пршута</span>
+                                <span class="item-price">420 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.traditional-meze.pork-prosciutto.desc"></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.main-dishes.title">Главно јадење</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.steak-truffle-mash.name">Бифтек со пире од тартуф</span>
+                                <span class="item-price">1,650 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.steak-truffle-mash.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.steak-kebabs-pepper-sauce.name">Бифтек ќебапи со пепер сос</span>
+                                <span class="item-price">1,700 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.steak-kebabs-pepper-sauce.desc">Ќебапи од чист телешки бифтек, зачини, пепер сос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.steak-baked-potato.name">Бифтек со пекарски компир</span>
+                                <span class="item-price">1,500 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.steak-baked-potato.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.steak-porcini-sauce.name">Бифтек со сос од вргањ</span>
+                                <span class="item-price">1,600 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.steak-porcini-sauce.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.pork-knuckle-own-sauce.name">Свинска коленица во сопствен сос</span>
+                                <span class="item-price">620 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.pork-knuckle-own-sauce.desc">Свинска коленица, домашен сос, црвено вино, чадена пиперка</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.pork-medallions-mushroom-sauce.name">Свински медаљони во сос од печурки</span>
+                                <span class="item-price">550 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.pork-medallions-mushroom-sauce.desc">Свински медаљони, шампињони, бел сос од печурки, пекарски компир, сол, бибиер</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.pork-fillet-caramelized-onion.name">Свинско филе со карамелизиран кромид</span>
+                                <span class="item-price">750 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.pork-fillet-caramelized-onion.desc">Свинско филе 300g, карамелизиран кромид</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.urban-burger.name">Урбана плескавица</span>
+                                <span class="item-price">480 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.urban-burger.desc">Шарска плескавица, кајмак, печурки, помфрит</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.shar-burger.name">Шарска плескавица</span>
+                                <span class="item-price">430 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.shar-burger.desc">Шарска плескавица, помфрит</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.chicken-parmigiana.name">Чикен Пармиџана</span>
+                                <span class="item-price">530 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.chicken-parmigiana.desc">Паниран пилешки стек, доматен сос, моцарела, шпагети со доматен сос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.chicken-noodles-veg-peanut-sauce.name">Пилешко со нудли и зеленчук во сос со кикирики</span>
+                                <span class="item-price">480 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.chicken-noodles-veg-peanut-sauce.desc">Обезкостен батак, зеленчук, нудли, кикирики, сос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.spring-crispy-chicken-schnitzel.name">Пролетна крцкава пилешка шницла</span>
+                                <span class="item-price">520 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.spring-crispy-chicken-schnitzel.desc">Крцкава пилешка шницла, ајсберг, шери домати, пармезан</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.chicken-fresh-tacos.name">Пилешки свежи такоси</span>
+                                <span class="item-price">520 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.chicken-fresh-tacos.desc">Tортиља, меко пилешко бифтече, ајдамер, домат, зелен микс, кромидче, лути пиперки, свит чили мајо, помфрит со зачини</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.main-dishes.satay-chicken-indonesian.name">Сатеј пилешко на индонезиски начин</span>
+                                <span class="item-price">560 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.main-dishes.satay-chicken-indonesian.desc">Ражничи од меко пилешко бифтече, ориз, пикантна чили брокула, младо кромидче, кориандер, индонезиски сос</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.fish-seafood.title">Риба и морско</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.fish-seafood.salmon-leek-turmeric-mash.name">Лосос во пире со праз и куркума</span>
+                                <span class="item-price">950 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.fish-seafood.salmon-leek-turmeric-mash.desc">Лосос, пире од компир, праз, куркума</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.fish-seafood.shrimp-red-sauce.name">Шкампи во црвен сос</span>
+                                <span class="item-price">650 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.fish-seafood.shrimp-red-sauce.desc">Шкампи, домашен доматен сос со шери, лук</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.fish-seafood.mango-crispy-shrimp-avocado.name">Манго криспи шкампи врз авокадо намаз</span>
+                                <span class="item-price">850 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.fish-seafood.mango-crispy-shrimp-avocado.desc">Криспи шкампи, авокадо намаз со лајм, манго, чили пиперче, црвена пиперка, магдонос</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.fish-seafood.sea-bream-dalmatian.name">Ципура Далматина</span>
+                                <span class="item-price">1,400 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.fish-seafood.sea-bream-dalmatian.desc">Ципура, блитва, компир</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.fish-seafood.salmon-burgers-sweet-spicy-sauce.name">Лосос плескавички прелиени со слатко-лут сос</span>
+                                <span class="item-price">850 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.fish-seafood.salmon-burgers-sweet-spicy-sauce.desc">сочни лосос плескавички, потпечени тиквички, слатко-лут сос</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.risotto-pasta.title">Рижото и паста</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.risotto-pasta.spaghetti-bolognese.name">Шпагети со домашен болоњезе сос</span>
+                                <span class="item-price">460 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.risotto-pasta.spaghetti-bolognese.desc">Шпагети, домашен болоњезе сос, мелено месо</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.risotto-pasta.linguine-shrimp.name">Лингвини со шкампи</span>
+                                <span class="item-price">750 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.risotto-pasta.linguine-shrimp.desc">Паста, шкампи, шери, домашен доматен сос, бело вино, лук</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.risotto-pasta.domatelo-cream-feta.name">Доматело паста со крем фета</span>
+                                <span class="item-price">380 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.risotto-pasta.domatelo-cream-feta.desc">Шпагети, кремаст доматен сос со фета сирење, масло од босилек</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.risotto-pasta.pasta-porcini.name">Паста со вргањ</span>
+                                <span class="item-price">520 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.risotto-pasta.pasta-porcini.desc">Паста, вргањ, сос, лукче</div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.risotto-pasta.penne-chili-vodka.name">Пене со домашен чили водка сос</span>
+                                <span class="item-price">380 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.risotto-pasta.penne-chili-vodka.desc">Пене паста, домашен доматен сос, пармезан, хопла, чили, лук</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.bread-potatoes.title">Лепче и компир</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.bread-potatoes.butter-bread-garlic-rosemary.name">Путер лепче со лук, рузмарин, путер</span>
+                                <span class="item-price">100 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.bread-potatoes.butter-bread-garlic-rosemary.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.bread-potatoes.young-baked-potato.name">Млад пекарски компир</span>
+                                <span class="item-price">220 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.bread-potatoes.young-baked-potato.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.bread-potatoes.fries-spiced.name">Помфрит со зачини</span>
+                                <span class="item-price">150 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.bread-potatoes.fries-spiced.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.bread-potatoes.truffle-oil-mash.name">Пире со масло од тартуф</span>
+                                <span class="item-price">300 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.bread-potatoes.truffle-oil-mash.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.bread-potatoes.porcini-sauce.name">Вргањ сос</span>
+                                <span class="item-price">250 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.bread-potatoes.porcini-sauce.desc"></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-header">
+                    <span data-i18n="menu.desserts.title">Десерти</span>
+                    <button class="menu-toggle" aria-label="Toggle menu category" aria-expanded="false">+</button>
+                </h3>
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.desserts.carrot-cake.name">Carrot cake</span>
+                                <span class="item-price">250 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.desserts.carrot-cake.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.desserts.black-forrest.name">Black Forrest</span>
+                                <span class="item-price">250 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.desserts.black-forrest.desc"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="item-name" data-i18n="menu.desserts.hazelnut-cheesecake.name">Чизкејк од лешник</span>
+                                <span class="item-price">360 MKD</span>
+                            </div>
+                            <div class="menu-ingredients" data-i18n="menu.desserts.hazelnut-cheesecake.desc"></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 data-i18n="about.title">За Botanika</h2>
+            <div class="about-content">
+                <p data-i18n="about.text1">„Ботаника“ е урбана кафана каде врвната храна е наш печат.</p>
+                <p data-i18n="about.text2">Простор создаден за опуштени вечери, дружења и приватни настани.</p>
+                <p data-i18n="about.text3">За време на викендите, атмосферата добива поинаков ритам – вечера со DJ и ретро вајб.</p>
+            </div>
+            <div class="about-events">
+                <h3 data-i18n="events.title">Приватни настани</h3>
+                <p data-i18n="events.text">Родендени, прослави и затворени вечери — јавете се да ја раскажеме вашата приказна.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 data-i18n="gallery.title">Галерија</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-image="https://images.unsplash.com/photo-1520975958221-6b1f0f41f0c4?w=1400&h=1050&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1520975958221-6b1f0f41f0c4?w=500&h=375&fit=crop" alt="Urban interior" loading="lazy">
+                </div>
+                <div class="gallery-item" data-image="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1400&h=1050&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&h=375&fit=crop" alt="Greenery" loading="lazy">
+                </div>
+                <div class="gallery-item" data-image="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1400&h=1050&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=500&h=375&fit=crop" alt="Table setting" loading="lazy">
+                </div>
+                <div class="gallery-item" data-image="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&h=1050&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&h=375&fit=crop" alt="Plated food" loading="lazy">
+                </div>
+                <div class="gallery-item" data-image="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1400&h=1050&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&h=375&fit=crop" alt="Restaurant vibe" loading="lazy">
+                </div>
+                <div class="gallery-item" data-image="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1400&h=1050&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500&h=375&fit=crop" alt="Coffee bar" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-image" src="" alt="">
+        <button class="lightbox-prev">‹</button>
+        <button class="lightbox-next">›</button>
+    </div>
+
+    <!-- Location & Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 data-i18n="contact.title">Локација и контакт</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3 data-i18n="contact.address.label">Адреса</h3>
+                        <p data-i18n="contact.address.text">Орце Николов, Скопје</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact.phone.label">Телефон</h3>
+                        <p><a href="tel:+38900000000">+389 XX XXX XXX</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact.hours.label">Работно време</h3>
+                        <p data-i18n="contact.hours.text">
+                            (placeholder)<br>
+                            (placeholder)<br>
+                            (placeholder)
+                        </p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Instagram</h3>
+                        <p>
+                            <a href="https://www.instagram.com/botanika.urbana.kafana/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile" class="contact-instagram">
+                                <span aria-hidden="true">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                    </svg>
+                                </span> @botanika.urbana.kafana
+                            </a>
+                        </p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps?q=Orce%20Nikolov%2C%20Skopje&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Botanika – location map"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="sticky-cta" id="sticky-cta">
+        <a href="tel:+38900000000" class="sticky-btn">
+            <span class="sticky-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+            </span>
+            <span data-i18n="cta.call.short">Повикај</span>
+        </a>
+        <a href="https://korpa.mk/partner/botanika-urbana-kafana" class="sticky-btn" target="_blank" rel="noopener noreferrer">
+            <span class="sticky-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+            </span>
+            <span data-i18n="cta.korpa.short">Korpa</span>
+        </a>
+        <a href="https://wolt.com/mk/mkd/skopje/restaurant/botani-urbana-kafana?srsltid=AfmBOopxae9DXOwQKNZzK1RCX-w6N5xu3UtIKKRpFf4g72TCA9hwee_d" class="sticky-btn" target="_blank" rel="noopener noreferrer">
+            <span class="sticky-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+            </span>
+            <span data-i18n="cta.wolt.short">Wolt</span>
+        </a>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
